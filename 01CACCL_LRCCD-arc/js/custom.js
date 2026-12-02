@@ -748,12 +748,11 @@
 			};
 		}
 	});
-	// app.component('prmExploreMainAfter', {
-	// 	template: '<lr-link-to-nde></lr-link-to-nde>'
-	// });
+	app.component('prmExploreMainAfter', {
+		template: '<lr-link-to-nde></lr-link-to-nde>'
+	});
 	app.component('prmBackToLibrarySearchButtonAfter', { 
-		template: '<lr-top-announcement></lr-top-announcement>'
-		// template: '<lr-top-announcement></lr-top-announcement><lr-link-to-nde></lr-link-to-nde>'
+		template: '<lr-top-announcement></lr-top-announcement><lr-link-to-nde></lr-link-to-nde>'
 	});
 	app.component('prmBackToSearchResultsButtonAfter', { 
 		template: '<lr-top-announcement></lr-top-announcement>'
