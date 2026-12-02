@@ -13,13 +13,45 @@
 	</div>
 <!-- Edit your own below this comment -->	
 	<div ng-class="$ctrl.fade" ng-if="$ctrl.showAnnounce({
-	cookieID: 'requests',
-	daysToHide: 30,
-	endDate: '2026-08-12'
+	cookieID: 'new=OneSearch',
+	daysToHide:30,
+	startDate: '2027-01-11',
+
 	});">
 		<p layout-margin layout-align="center center">
 			<md-icon md-svg-icon="action:ic_announcement_24px" aria-label="announcement"></md-icon>
-			The ability to request items will be restored on Thursday, August 13.
+			OneSearch has been updated! <a href="https://caccl-lrccd.primo.exlibrisgroup.com/nde/home?lang=en&amp;vid=01CACCL_LRCCD%3ASCC">Visit the new OneSearch</a>
+			<md-button class="md-raised" ng-click="$ctrl.hideAnnounce();">
+				Hide this announcement
+				<md-icon md-svg-icon="navigation:ic_close_24px" aria-label="Close"></md-icon>
+			</md-button>
+		</p>
+	</div>
+
+	<div ng-class="$ctrl.fade" ng-if="$ctrl.showAnnounce({
+	cookieID: 'end-of-term',
+	daysToHide:10,
+	startDate: '2026-12-10',
+	endDate: '2026-12-21'
+	});">
+		<p layout-margin layout-align="center center">
+			<md-icon md-svg-icon="action:ic_announcement_24px" aria-label="announcement"></md-icon>
+			Avoid hassles&mdash;return your library items. <a href="https://answers.library.losrios.edu/scc/faq/316527" target="_blank">More info <lr-ext-link-icon></lr-ext-link-icon></a>
+			<md-button class="md-raised" ng-click="$ctrl.hideAnnounce();">
+				Hide this announcement
+				<md-icon md-svg-icon="navigation:ic_close_24px" aria-label="Close"></md-icon>
+			</md-button>
+		</p>
+	</div>
+	<div ng-class="$ctrl.fade" ng-if="$ctrl.showAnnounce({
+	cookieID: 'requests',
+	daysToHide: 30,
+	startDate: '2026-12-22',
+	endDate: '2027-01-03'
+	});">
+		<p layout-margin layout-align="center center">
+			<md-icon md-svg-icon="action:ic_announcement_24px" aria-label="announcement"></md-icon>
+			The ability to request items will be restored on Monday, January 4.
 			<md-button class="md-raised" ng-click="$ctrl.hideAnnounce();">
 				Hide this announcement
 				<md-icon md-svg-icon="navigation:ic_close_24px" aria-label="Close"></md-icon>
