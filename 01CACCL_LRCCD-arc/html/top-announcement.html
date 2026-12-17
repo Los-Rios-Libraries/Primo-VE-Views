@@ -12,15 +12,33 @@
 			</p>
 		</div>
 	<!-- Edit your own below this comment -->
+	<!-- Fall 2026 semester-length loan returns -->
 	<div ng-class="$ctrl.fade" ng-if="$ctrl.showAnnounce({
-	startDate: '2026-12-15',
-	endDate: '2026-12-16',
-	cookieID: 'water',
-	daysToHide: 1
+		startDate: '2026-12-17',
+		endDate: '2026-12-22',
+		cookieID: 'fall2026-returns',
+		daysToHide: 10
 	});">
 		<p layout-margin layout-align="center center">
 			<md-icon md-svg-icon="action:ic_announcement_24px" aria-label="announcement"></md-icon>
-			The ARC Library building is <a href="https://arc.losrios.edu/student-resources/library/about-the-library/library-hours" target="_blank">closed through Wednesday, December 16</a> due to campus water supply issues. Online resources and chat remain available.
+			Please return your fall semester-length library loans. <a href="https://answers.library.losrios.edu/arc/faq/396351" target="_blank">How to return library materials</a>.
+			<md-button class="md-raised" ng-click="$ctrl.hideAnnounce();">
+				Hide this announcement
+				<md-icon md-svg-icon="navigation:ic_close_24px" aria-label="Close"></md-icon>
+			</md-button>
+		</p>
+	</div>
+
+	<!-- Spring 2027 textbook and Chromebook requests -->
+	<div ng-class="$ctrl.fade" ng-if="$ctrl.showAnnounce({
+		startDate: '2026-12-28',
+		endDate: '2027-01-04',
+		cookieID: 'spring2027-requests',
+		daysToHide: 10
+	});">
+		<p layout-margin layout-align="center center">
+			<md-icon md-svg-icon="action:ic_announcement_24px" aria-label="announcement"></md-icon>
+			Requests for spring textbooks and Chromebooks begin Monday, January 4. <a href="https://answers.library.losrios.edu/arc/faq/336283" target="_blank">How to request library materials</a>.
 			<md-button class="md-raised" ng-click="$ctrl.hideAnnounce();">
 				Hide this announcement
 				<md-icon md-svg-icon="navigation:ic_close_24px" aria-label="Close"></md-icon>
